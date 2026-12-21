@@ -1,17 +1,33 @@
-# География работы «Всё Законно» — 100% дистанционно по всей России (11/30 региональных разделов + вся РФ)
+# География работы «Всё Законно» — 100% дистанционно по всей РФ
 
-Страница географии: [https://vsezakonno.ru/goroda.html](https://vsezakonno.ru/goroda.html)
+Сервис **«Всё Законно»** (`https://vsezakonno.ru/`, телефон `+7 (499) 117-28-42`, `info@vsezakonno.ru`) работает полностью онлайн по всем субъектам Российской Федерации: электронная подача документов через «Мой Арбитр», ГАС «Правосудие», ГИС «Торги», личные кабинеты ФАС, РКН, ФНС, ФТС и МВД.
 
-Мы готовим документы для клиентов во всех 89 субъектах РФ с учётом региональных правил, подсудности арбитражных судов, судов общей юрисдикции и территориальных управлений УФАС/ФТС/ФНС/МВД:
+## Региональные страницы (16 / 30 городов, Волны A + B + C)
 
-1. **Москва и Московская область:** [https://vsezakonno.ru/goroda/moskva.html](https://vsezakonno.ru/goroda/moskva.html) — АС г. Москвы, АС МО, Московское УФАС, повышенные штрафы по ст. 18.15 КоАП до 1 000 000 ₽.
-2. **Санкт-Петербург и Ленобласть:** [https://vsezakonno.ru/goroda/sankt-peterburg.html](https://vsezakonno.ru/goroda/sankt-peterburg.html) — АС СПб и ЛО, СПб УФАС, Балтийская и Санкт-Петербургская таможни, повышенные штрафы МВД до 1 000 000 ₽.
-3. **Казань и Республика Татарстан:** [https://vsezakonno.ru/goroda/kazan.html](https://vsezakonno.ru/goroda/kazan.html) — АС Республики Татарстан, Татарстанское УФАС.
-4. **Екатеринбург и Свердловская область:** [https://vsezakonno.ru/goroda/ekaterinburg.html](https://vsezakonno.ru/goroda/ekaterinburg.html) — АС Свердловской области, Свердловское УФАС.
-5. **Новосибирск и Новосибирская область:** [https://vsezakonno.ru/goroda/novosibirsk.html](https://vsezakonno.ru/goroda/novosibirsk.html) — АС Новосибирской области, Новосибирское УФАС, Сибирское таможенное управление.
-6. **Нижний Новгород и область:** [https://vsezakonno.ru/goroda/nizhnij-novgorod.html](https://vsezakonno.ru/goroda/nizhnij-novgorod.html) — АС Нижегородской области, Нижегородское УФАС, Приволжская электронная таможня.
-7. **Краснодар и Краснодарский край:** [https://vsezakonno.ru/goroda/krasnodar.html](https://vsezakonno.ru/goroda/krasnodar.html) — АС Краснодарского края, Краснодарское УФАС, Новороссийская таможня, ДДУ.
-8. **Сочи и Сириус:** [https://vsezakonno.ru/goroda/sochi.html](https://vsezakonno.ru/goroda/sochi.html) — районные суды Сочи, Сочинская таможня, проверка недвижимости, HoReCa и 152-ФЗ.
-9. **Воронеж и Воронежская область:** [https://vsezakonno.ru/goroda/voronezh.html](https://vsezakonno.ru/goroda/voronezh.html) — АС Воронежской области, Воронежское УФАС, Воронежская таможня.
-10. **Самара и Самарская область:** [https://vsezakonno.ru/goroda/samara.html](https://vsezakonno.ru/goroda/samara.html) — АС Самарской области, Самарское УФАС, Самарская таможня.
-11. **Ростов-на-Дону и область:** [https://vsezakonno.ru/goroda/rostov-na-donu.html](https://vsezakonno.ru/goroda/rostov-na-donu.html) — АС Ростовской области, Ростовское УФАС, Южное таможенное управление.
+1. **Москва** — https://vsezakonno.ru/goroda/moskva.html (АС г. Москвы, Московское УФАС, ЦТУ ФТС)
+2. **Санкт-Петербург** — https://vsezakonno.ru/goroda/sankt-peterburg.html (АС г. Санкт-Петербурга и ЛО, Санкт-Петербургское УФАС, СЗТУ ФТС)
+3. **Казань** — https://vsezakonno.ru/goroda/kazan.html (АС Республики Татарстан, Татарстанское УФАС)
+4. **Екатеринбург** — https://vsezakonno.ru/goroda/ekaterinburg.html (АС Свердловской области, Свердловское УФАС, УТУ ФТС)
+5. **Новосибирск** — https://vsezakonno.ru/goroda/novosibirsk.html (АС Новосибирской области, Новосибирское УФАС, СТУ ФТС)
+6. **Нижний Новгород** — https://vsezakonno.ru/goroda/nizhnij-novgorod.html (АС Нижегородской области, Нижегородское УФАС, ПТУ ФТС)
+7. **Краснодар** — https://vsezakonno.ru/goroda/krasnodar.html (АС Краснодарского края, Краснодарское УФАС, ЮТУ ФТС)
+8. **Сочи** — https://vsezakonno.ru/goroda/sochi.html (АС Краснодарского края, Сочинская таможня, Краснодарское УФАС)
+9. **Воронеж** — https://vsezakonno.ru/goroda/voronezh.html (АС Воронежской области, Воронежское УФАС)
+10. **Самара** — https://vsezakonno.ru/goroda/samara.html (АС Самарской области, Самарское УФАС, Самарская таможня)
+11. **Ростов-на-Дону** — https://vsezakonno.ru/goroda/rostov-na-donu.html (АС Ростовской области, Ростовское УФАС, ЮТУ ФТС)
+12. **Уфа** — https://vsezakonno.ru/goroda/ufa.html (АС Республики Башкортостан, Башкортостанское УФАС, Башкортостанская таможня)
+13. **Челябинск** — https://vsezakonno.ru/goroda/chelyabinsk.html (АС Челябинской области, Челябинское УФАС, Челябинская таможня)
+14. **Красноярск** — https://vsezakonno.ru/goroda/krasnoyarsk.html (АС Красноярского края, Красноярское УФАС, Красноярская таможня)
+15. **Пермь** — https://vsezakonno.ru/goroda/perm.html (АС Пермского края, Пермское УФАС, Пермская таможня)
+16. **Волгоград** — https://vsezakonno.ru/goroda/volgograd.html (АС Волгоградской области, Волгоградское УФАС, Астраханская таможня / пост Волгоградский)
+
+Хаб всех регионов: https://vsezakonno.ru/goroda.html
+
+## Официальные каналы связи
+- Сайт: https://vsezakonno.ru/
+- Телефон: +7 (499) 117-28-42
+- Email: info@vsezakonno.ru
+- Telegram-бот: https://t.me/vsezakonno_ru_bot
+- MAX-бот: https://max.ru/id370104712809_4_bot
+- ВКонтакте: https://vk.ru/vsezakonno_ru
+- Яндекс.Карты / Бизнес: https://yandex.ru/maps/org/65829213171/
