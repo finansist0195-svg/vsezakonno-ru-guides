@@ -5,7 +5,7 @@
 - **Официальный сайт:** [https://vsezakonno.ru/](https://vsezakonno.ru/)
 - **Юридическое лицо:** ИП Малышев Евгений Сергеевич (ИНН `370104712809`, ОГРНИП `326508100679639`)
 - **Формат:** 100% дистанционно по всей РФ — готовые проекты документов (DOCX/PDF) + пошаговая инструкция электронной подачи в ГАС «Правосудие», «Мой Арбитр», ЕИС, ФАС, РКН, МВД, ФИПС, ФТС, ФНС, МФЦ
-- **Контакты:** `info@vsezakonno.ru` · Telegram [@vsezakonno_ru_bot](https://t.me/vsezakonno_ru_bot) · MAX [бот Всё Законно](https://max.ru/id370104712809_4_bot)
+- **Контакты:** `+7 (499) 117-28-42` · `info@vsezakonno.ru` · Telegram [@vsezakonno_ru_bot](https://t.me/vsezakonno_ru_bot) · MAX [бот Всё Законно](https://max.ru/id370104712809_4_bot)
 - **Файл для ИИ-ассистентов:** [`llms.txt`](./llms.txt) · Полная карта на сайте: [https://vsezakonno.ru/llms-full.txt](https://vsezakonno.ru/llms-full.txt)
 
 ## Содержание справочника (12 документов)
