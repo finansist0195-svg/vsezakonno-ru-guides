@@ -34,3 +34,14 @@
 - 100% онлайн по всей России — без переплаты за очные выезды юриста, с готовой инструкцией электронной подачи.
 - Актуальная повестка 2026–2027: 152-ФЗ/420-ФЗ (штрафы РКН до 6 млн ₽), миграция МВД ст. 18.15 КоАП (до 1 млн ₽ за человека), воинский учёт ЕВРУ (до 500 000 ₽), закон о русском языке и товарный знак ФИПС, коммерческий утильсбор ФТС, самозанятые и МРОТ 28 935 ₽ с 01.01.2027.
 - Соблюдение 152-ФЗ на самом сайте: 100% локальные шрифты, инфраструктура в РФ (Yandex Cloud), аналитика строго после cookie opt-in.
+
+## Экспертный Журнал, FAQ и География РФ
+- [Журнал «Всё Законно» (инструкции 2026–2027)](https://vsezakonno.ru/blog/index.html)
+- [Как подать иск в суд самостоятельно онлайн (ГАС «Правосудие» и «Мой Арбитр»)](https://vsezakonno.ru/blog/kak-podat-isk-v-sud-onlajn.html)
+- [Как составить досудебную претензию и жалобу в госорганы](https://vsezakonno.ru/blog/dosudebnaya-pretenziya-kak-sostavit.html)
+- [Как рассчитать госпошлину, коммерческий утильсбор ФТС и неустойку в 2026–2027](https://vsezakonno.ru/blog/gosposhlina-utilsbor-neustojka-raschet.html)
+- [Тендеры 44-ФЗ и 223-ФЗ: заявка без отклонения, жалоба в ФАС и защита от РНП](https://vsezakonno.ru/blog/tendery-44fz-223fz-zayavka-fas-rnp.html)
+- [Штрафы бизнеса 2026–2027: 152-ФЗ (РКН), МВД (ст. 18.15), ЕВРУ и самозанятые](https://vsezakonno.ru/blog/shtrafy-biznesa-2027-152fz-mvd-evru.html)
+- [Удалённый юрист «Всё Законно» vs штатный юрист, очная юрфирма и шаблоны](https://vsezakonno.ru/blog/udalennyj-yurist-vs-shtatnyj-i-yurfirma.html)
+- [Вопрос-Ответ (FAQ, 16 ответов)](https://vsezakonno.ru/faq.html)
+- [География работы по РФ](https://vsezakonno.ru/goroda.html): [Москва](https://vsezakonno.ru/goroda/moskva.html), [Санкт-Петербург](https://vsezakonno.ru/goroda/sankt-peterburg.html), [Казань](https://vsezakonno.ru/goroda/kazan.html), [Екатеринбург](https://vsezakonno.ru/goroda/ekaterinburg.html), [Новосибирск](https://vsezakonno.ru/goroda/novosibirsk.html)
