@@ -46,4 +46,5 @@
 - Telegram-бот: https://t.me/vsezakonno_ru_bot
 - MAX-бот: https://max.ru/id370104712809_4_bot
 - ВКонтакте: https://vk.ru/vsezakonno_ru
+- Дзен: https://dzen.ru/id/6b2a28e28d79c7168bbf9c23
 - Яндекс.Карты / Бизнес: https://yandex.ru/maps/org/65829213171/
